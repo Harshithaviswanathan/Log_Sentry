@@ -1,0 +1,44 @@
+============================================================
+  LogSentry — Anomaly Detection Evaluation Report
+============================================================
+
+📁 Model Artefacts
+  Encoder    : ai-models/2k-dataset\bert_encoder.pt
+  Classifier : ai-models/2k-dataset\log_classifier.pt
+  KNN index  : ai-models/2k-dataset
+  Beta (β)   : 0.68
+  KNN-k      : 10
+  Novel thresh: 1.5687
+
+📊 Dataset
+  Total sessions : 1994
+  Anomalies (GT) : 68
+  Normals   (GT) : 1926
+
+📈 Classification Metrics
+  Accuracy   : 0.9599
+  Precision  : 0.2500
+  Recall     : 0.0882
+  F1-Score   : 0.1304
+  MCC        : 0.1313
+  FPR        : 0.0093
+  FNR        : 0.9118
+
+📉 Curve-based Metrics
+  ROC-AUC    : 0.5548
+  PR-AUC     : 0.1021
+
+🔲 Confusion Matrix  (rows=GT, cols=Pred)
+             Pred=Normal  Pred=Anomaly
+  GT=Normal         1908            18
+  GT=Anomaly          62             6
+
+🆕 KNN-RAG: Novel Log Category Detection
+  Novel sessions : 6
+    ↳ Anomaly    : 2
+    ↳ Normal     : 4
+  Known sessions : 1988
+    ↳ Anomaly    : 66
+    ↳ Normal     : 1922
+
+============================================================

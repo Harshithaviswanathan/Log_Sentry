@@ -1,0 +1,12 @@
+.env
+.env.development
+.env.production
+
+
+.venv
+.vscode
+
+__pycache__
+*.pyc
+
+ai-models/

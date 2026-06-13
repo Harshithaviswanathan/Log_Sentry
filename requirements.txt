@@ -1,0 +1,10 @@
+transformers
+sentence-transformers
+faiss-cpu
+torch
+pandas
+scikit-learn
+matplotlib
+scipy
+dotenv
+tqdmcaptum
